@@ -1,0 +1,119 @@
+.results-page {
+  min-height: 100vh;
+  background: #f8f9ff;
+  display: flex;
+  flex-direction: column;
+  font-family: 'Roboto', sans-serif;
+}
+
+.results-body {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 48px 16px;
+}
+
+.results-card {
+  background: #fff;
+  border-radius: 20px;
+  padding: 52px 44px;
+  max-width: 500px;
+  width: 100%;
+  text-align: center;
+  box-shadow: 0 8px 40px rgba(38, 56, 104, 0.12);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.won-card {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/quiz-game-congrats-card-bg.png');
+  background-size: cover;
+  background-position: center;
+}
+
+.lose-card {
+  background: #fff;
+}
+
+.trophy-img {
+  width: 110px;
+  object-fit: contain;
+}
+
+.lose-img {
+  width: 130px;
+  object-fit: contain;
+}
+
+.results-main-heading {
+  font-size: 32px;
+  font-weight: 800;
+  color: #263868;
+  margin: 0;
+}
+
+.lose-title {
+  color: #bf2626;
+}
+
+.results-percent-heading {
+  font-size: 20px;
+  font-weight: 700;
+  color: #263868;
+  margin: 0;
+}
+
+.results-success-text {
+  font-size: 15px;
+  color: #475569;
+  margin: 0;
+}
+
+.results-score-para {
+  font-size: 15px;
+  color: #64748b;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.results-btns {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+
+.report-btn {
+  background: #263868;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 36px;
+  font-family: 'Roboto', sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.report-btn:hover {
+  background: #1a2540;
+}
+
+@media (max-width: 480px) {
+  .results-card {
+    padding: 32px 20px;
+  }
+
+  .results-main-heading {
+    font-size: 24px;
+  }
+
+  .results-percent-heading {
+    font-size: 17px;
+  }
+}

@@ -1,0 +1,447 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700;800&display=swap');
+
+/* ── Page Shell ─────────────────────────────────────── */
+.quiz-page {
+  min-height: 100vh;
+  background-color: #f8f9ff;
+  display: flex;
+  flex-direction: column;
+  font-family: 'Roboto', sans-serif;
+}
+
+.quiz-page-body {
+  flex: 1;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 40px 24px 60px;
+}
+
+/* ── Loader ──────────────────────────────────────────── */
+.loader-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 400px;
+  width: 100%;
+}
+
+/* ── Layout: card + sidebar ─────────────────────────── */
+.quiz-layout {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 24px;
+  width: 100%;
+  max-width: 980px;
+}
+
+/* ── Main Quiz Card ──────────────────────────────────── */
+.quiz-main-card {
+  flex: 1;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 40px 40px 36px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+}
+
+/* ── Top bar: QUESTION label + counter ───────────────── */
+.quiz-top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.question-label {
+  font-size: 14px;
+  font-weight: 700;
+  color: #1e293b;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin: 0;
+}
+
+.question-counter {
+  font-size: 16px;
+  font-weight: 600;
+  color: #334155;
+  margin: 0;
+}
+
+/* ── Timer ───────────────────────────────────────────── */
+.timer-row {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 24px;
+}
+
+.timer-display {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: #1e3a6e;
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+}
+
+/* ── Question text ───────────────────────────────────── */
+.question-text {
+  font-size: 17px;
+  font-weight: 500;
+  color: #1e293b;
+  line-height: 1.65;
+  margin: 0 0 28px 0;
+}
+
+/* ── Options list ────────────────────────────────────── */
+.options-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 32px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.option-list-item {
+  width: 100%;
+}
+
+/* DEFAULT option button */
+.option-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 20px;
+  border: 2px solid #cbd5e1;
+  border-radius: 8px;
+  background: #ffffff;
+  font-family: 'Roboto', sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  color: #334155;
+  cursor: pointer;
+  text-align: left;
+  transition: border-color 0.15s, background 0.15s;
+  line-height: 1.4;
+}
+
+.option-btn:hover:not(:disabled) {
+  border-color: #1e3a6e;
+  background: #f0f4ff;
+}
+
+/* Correct answer highlight */
+.option-correct {
+  background: #e6f4ec !important;
+  border-color: #1c944b !important;
+  color: #1c944b !important;
+  font-weight: 500;
+}
+
+/* Wrong answer highlight */
+.option-wrong {
+  background: #fef2f2 !important;
+  border-color: #dc2626 !important;
+  color: #dc2626 !important;
+  font-weight: 500;
+}
+
+/* Circle icons beside options */
+.opt-icon {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  margin-left: 10px;
+}
+
+/* ── IMAGE options ───────────────────────────────────── */
+.image-options-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin: 0 0 32px 0;
+}
+
+.image-option-btn {
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+  gap: 8px;
+  height: auto;
+}
+
+.opt-img {
+  width: 100%;
+  max-height: 120px;
+  object-fit: cover;
+  border-radius: 6px;
+  display: block;
+}
+
+/* ── SINGLE SELECT options ───────────────────────────── */
+.radio-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 18px;
+  border: 2px solid #cbd5e1;
+  border-radius: 8px;
+  background: #ffffff;
+  transition: border-color 0.15s;
+  cursor: pointer;
+}
+
+.radio-item:hover {
+  border-color: #1e3a6e;
+}
+
+.radio-input {
+  width: 18px;
+  height: 18px;
+  accent-color: #1e3a6e;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.radio-label {
+  font-family: 'Roboto', sans-serif;
+  font-size: 15px;
+  color: #334155;
+  flex: 1;
+  cursor: pointer;
+  line-height: 1.4;
+}
+
+.label-correct {
+  color: #1c944b !important;
+  font-weight: 600;
+}
+
+.label-wrong {
+  color: #dc2626 !important;
+  font-weight: 600;
+}
+
+/* ── Next / Submit button ────────────────────────────── */
+.next-btn {
+  width: 100%;
+  padding: 15px;
+  background: #1e3a6e;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-family: 'Roboto', sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s, opacity 0.2s;
+  letter-spacing: 0.3px;
+}
+
+.next-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.next-btn:not(:disabled):hover {
+  background: #162c54;
+}
+
+/* ── Question Number Sidebar ─────────────────────────── */
+.question-sidebar {
+  width: 80px;
+  flex-shrink: 0;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 20px 12px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav-num {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #f1f5f9;
+  border: 2px solid #e2e8f0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Roboto', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  color: #64748b;
+  margin: 0;
+  flex-shrink: 0;
+}
+
+.nav-active {
+  background: #1e3a6e !important;
+  border-color: #1e3a6e !important;
+  color: #ffffff !important;
+}
+
+.nav-done {
+  background: #e6f4ec !important;
+  border-color: #1c944b !important;
+  color: #1c944b !important;
+}
+
+/* ── Failure view ────────────────────────────────────── */
+.center-view {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 60px 16px;
+  width: 100%;
+}
+
+.failure-img {
+  width: 260px;
+  max-width: 90%;
+  margin-bottom: 28px;
+}
+
+.failure-heading {
+  font-size: 24px;
+  font-weight: 800;
+  color: #1e293b;
+  margin: 0 0 10px 0;
+}
+
+.failure-para {
+  font-size: 15px;
+  color: #64748b;
+  margin: 0 0 28px 0;
+}
+
+.retry-btn {
+  background: #1e3a6e;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 13px 40px;
+  font-size: 15px;
+  font-family: 'Roboto', sans-serif;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.retry-btn:hover {
+  background: #162c54;
+}
+
+/* ── Tablet (≤ 900px) ────────────────────────────────── */
+@media screen and (max-width: 900px) {
+  .quiz-page-body {
+    padding: 28px 16px 48px;
+  }
+
+  .quiz-layout {
+    gap: 16px;
+  }
+
+  .quiz-main-card {
+    padding: 28px 24px 28px;
+  }
+
+  .question-sidebar {
+    width: 64px;
+    padding: 16px 8px;
+  }
+
+  .nav-num {
+    width: 36px;
+    height: 36px;
+    font-size: 13px;
+  }
+}
+
+/* ── Mobile (≤ 576px) ────────────────────────────────── */
+@media screen and (max-width: 576px) {
+  .quiz-page-body {
+    padding: 16px 12px 40px;
+    align-items: flex-start;
+  }
+
+  .quiz-layout {
+    flex-direction: column-reverse;
+    gap: 12px;
+  }
+
+  .quiz-main-card {
+    padding: 20px 16px 20px;
+    width: 100%;
+  }
+
+  .question-sidebar {
+    width: 100%;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    padding: 12px 12px;
+    gap: 8px;
+  }
+
+  .nav-num {
+    width: 34px;
+    height: 34px;
+    font-size: 12px;
+  }
+
+  .question-text {
+    font-size: 15px;
+    margin-bottom: 20px;
+  }
+
+  .image-options-list {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .opt-img {
+    max-height: 90px;
+  }
+
+  .next-btn {
+    font-size: 15px;
+    padding: 13px;
+  }
+
+  .timer-display {
+    width: 44px;
+    height: 44px;
+    font-size: 16px;
+  }
+
+  .option-btn {
+    font-size: 14px;
+    padding: 12px 14px;
+  }
+
+  .radio-item {
+    padding: 11px 14px;
+  }
+}
+
+@media screen and (max-width: 375px) {
+  .image-options-list {
+    grid-template-columns: 1fr;
+  }
+}

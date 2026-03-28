@@ -1,0 +1,43 @@
+.notfound-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 32px 16px;
+  background: #f8f9ff;
+  font-family: 'Roboto', sans-serif;
+}
+
+.notfound-img {
+  width: 220px;
+  max-width: 80%;
+  margin-bottom: 24px;
+}
+
+.notfound-title {
+  font-size: 28px;
+  font-weight: 800;
+  color: #263868;
+  margin-bottom: 10px;
+}
+
+.notfound-para {
+  font-size: 16px;
+  color: #64748b;
+  margin-bottom: 28px;
+  max-width: 400px;
+}
+
+.notfound-btn {
+  background: #263868;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 13px 36px;
+  font-size: 16px;
+  font-family: 'Roboto', sans-serif;
+  font-weight: 700;
+  cursor: pointer;
+}
